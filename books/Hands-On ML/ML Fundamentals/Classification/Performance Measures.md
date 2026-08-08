@@ -165,7 +165,7 @@ plt.show()
 
 ![[3-5.png]]
 
-Another way to choose a trade-off is to **plot precision directly against recall** ( #PR curve):
+Another way to choose a trade-off is to **plot precision directly against recall**, or #PR curve:
 
 ```python
 plt.plot(recalls, precisions, linewidth=2, label="Precision/Recall curve")
@@ -231,7 +231,7 @@ plt.show()
 
 The dotted line is the **ROC curve of a purely random classifier**; a good classifier stays as far from it as possible (toward the top-left corner). Once again there's a trade-off: **the higher the recall (TPR), the more false positives (FPR)**. 
 
-One way to compare classifiers is the **area under the curve** ( #AUC ): a perfect classifier has ROC AUC equal to 1, a purely random one has 0.5.
+One way to compare classifiers is the **area under the curve**, or #AUC: a perfect classifier has ROC AUC equal to 1, a purely random one has 0.5.
 
 ```python
 from sklearn.metrics import roc_auc_score

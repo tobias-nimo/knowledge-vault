@@ -1,5 +1,5 @@
 # PCA
-Principal component analysis ( #PCA ) is by far the most popular dimensionality reduction algorithm. It first identifies the **hyperplane that lies closest to the data**, and then **projects the data onto it**.
+Principal component analysis —or #PCA— is by far the most popular dimensionality reduction algorithm. It first identifies the **hyperplane that lies closest to the data**, and then **projects the data onto it**.
 
 ## How PCA Works
 
@@ -28,7 +28,7 @@ The $i$-th axis is called the **$i$-th principal component** of the data. For ex
 After the projection, the first PC corresponds to the $z_1$ axis, and the second PC corresponds to the $z_2$ axis.
 ![[7-3.png]]
 
-To find the principal components we use a standard matrix factorization technique called **singular value decomposition** ( #SVD ), which decomposes the training set matrix $\mathbf{X}$ into the product $\mathbf{U} \, \mathbf{\Sigma} \, \mathbf{V}^\intercal$, where $\mathbf{V}$ contains the unit vectors defining all the PCs, in order:
+To find the principal components we use a standard matrix factorization technique called **singular value decomposition**, or #SVD, which decomposes the training set matrix $\mathbf{X}$ into the product $\mathbf{U} \, \mathbf{\Sigma} \, \mathbf{V}^\intercal$, where $\mathbf{V}$ contains the unit vectors defining all the PCs, in order:
 $$\mathbf{V} = \begin{pmatrix} \mid & \mid & & \mid \\ \mathbf{c}_1 & \mathbf{c}_2 & \cdots & \mathbf{c}_n \\ \mid & \mid & & \mid \end{pmatrix}$$
 $\mathbf{c}_i$ — the unit vector defining the $i$-th principal component.
 

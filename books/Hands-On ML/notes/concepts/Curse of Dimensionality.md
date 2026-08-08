@@ -5,7 +5,7 @@ As the number of features grows, the volume of the feature space increases so ra
 
 Sparse data makes learning much harder:
 
-- **Distance-based algorithms** (e.g.  #k-nearest-neighbors) become less effective because even the nearest neighbors may be far away.
+- **Distance-based algorithms** (e.g. #k-nearest-neighbors) become less effective because even the nearest neighbors may be far away.
 - Many algorithms **scale poorly** with the number of features, making them slower or even impractical (e.g. #SVM and dense #neural-networks).
 - New instances are often far from the training data, forcing models to make predictions from **large extrapolations**.
 - Distinguishing real patterns from random noise becomes more difficult, increasing the risk of **overfitting** and making regularization even more important.

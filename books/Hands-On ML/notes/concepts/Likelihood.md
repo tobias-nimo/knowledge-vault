@@ -22,7 +22,7 @@ $$
 > The likelihood function is **not a probability distribution**. A probability density integrates to 1 over all possible values of $x$, whereas the likelihood is a function of $\theta$, and its integral over the parameter space has no special meaning—it can be any positive value.
 
 ## Maximum Likelihood Estimation
-Given a dataset $\mathbf{X}$, a common task is to estimate the parameter values that **maximize the likelihood function**. This is called the maximum likelihood estimate ( #MLE ):
+Given a dataset $\mathbf{X}$, a common task is to estimate the parameter values that **maximize the likelihood function**. This is called the maximum likelihood estimate, or #MLE:
 $$  
 \hat{\theta}
 =

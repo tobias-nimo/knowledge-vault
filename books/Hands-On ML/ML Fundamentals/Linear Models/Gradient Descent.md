@@ -161,7 +161,7 @@ By convention each round of $m$ iterations is an #epoch. Where batch GD iterated
 ![[4-10.png]]
 
 > [!warning] **Training instances must be IID**  
-> SGD assumes training instances are **independent and identically distributed** ( #IID ). For example, if instances are ordered (e.g., by label), SGD may optimize for one subset at a time and fail to converge near the global optimum. 
+> SGD assumes training instances are **independent and identically distributed**, or #IID. For example, if instances are ordered (e.g., by label), SGD may optimize for one subset at a time and fail to converge near the global optimum. 
 > 
 > Note that random sampling can draw some instances multiple times while skipping others in an epoch, while sequentially iterating through a shuffled dataset avoids this but is usually no better in practice.
 

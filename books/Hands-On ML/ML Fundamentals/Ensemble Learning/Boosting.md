@@ -63,7 +63,7 @@ ada_clf = AdaBoostClassifier(
 ## Gradient Boosting
 #gradient-boosting sequentially adds predictors, each trained to correct its predecessor by **fitting the residual errors** left by the previous predictor.
 
-Using decision trees as base predictors gives *gradient boosted regression trees* ( #GBRT ). Let's walk through it manually on a noisy quadratic dataset:
+Using decision trees as base predictors gives *gradient boosted regression trees*, or #GBRT. Let's walk through it manually on a noisy quadratic dataset:
 
 ```python
 import numpy as np

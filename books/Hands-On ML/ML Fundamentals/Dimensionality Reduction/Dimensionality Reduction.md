@@ -42,7 +42,7 @@ Simply projecting onto a plane (e.g. by dropping $x_3$) would squash the differe
 
 The *Swiss Roll* is an example of a **2D manifold**: a 2D shape that's been **bent and twisted inside a higher-dimensional space**. More generally, a $d$-dimensional manifold is a part of an $n$-dimensional space (with $d < n$) that locally resembles a $d$-dimensional hyperplane. For the Swiss roll, $d = 2$ and $n = 3$: it locally looks like a 2D plane, but it's rolled up in the third dimension.
 
-Many algorithms ( #LLE, #isomap, #t-SNE, #UMAP ) work by modeling the manifold the instances lie on — this is called **manifold learning**. It relies on the **manifold assumption**: most real-world high-dimensional datasets lie close to a much lower-dimensional manifold. This is very often observed empirically.
+Many algorithms —#LLE, #isomap, #t-SNE, #UMAP— work by modeling the manifold the instances lie on — this is called **manifold learning**. It relies on the **manifold assumption**: most real-world high-dimensional datasets lie close to a much lower-dimensional manifold. This is very often observed empirically.
 
 Think again about [[MNIST]]: handwritten digits are made of connected lines, have white borders, and are roughly centered. If you generated images at random, only a tiny fraction would look like digits. The **degrees of freedom** for producing a digit are far fewer than for producing *any* image, and those constraints squeeze the dataset onto a lower-dimensional manifold.
 

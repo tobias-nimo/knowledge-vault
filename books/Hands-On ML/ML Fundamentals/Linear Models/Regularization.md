@@ -49,7 +49,7 @@ ridge_reg.fit(X, y)
 ridge_reg.predict([[1.5]])  # array([1.84414523])
 ```
 
- Or with **gradient descent** ( #SGD ):
+ Or with **gradient descent** #SGD:
  
 ```python
 from sklearn.linear_model import SGDRegressor

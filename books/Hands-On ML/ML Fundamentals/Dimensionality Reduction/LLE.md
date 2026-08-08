@@ -1,5 +1,5 @@
 # LLE
-**Locally linear embedding** ( #LLE ) is a *nonlinear dimensionality reduction* technique. It is a #manifold-learning technique that does not rely on projections, unlike PCA and random projection.
+**Locally linear embedding** —or #LLE— is a *nonlinear dimensionality reduction* technique. It is a #manifold-learning technique that does not rely on projections, unlike PCA and random projection.
 
 In a nutshell, LLE first measures how each training instance **linearly relates to its nearest neighbors**, then looks for a low-dimensional representation of the training set where these **local relationships are best preserved**. This makes it particularly good at unrolling twisted manifolds, especially when there isn't too much noise.
 

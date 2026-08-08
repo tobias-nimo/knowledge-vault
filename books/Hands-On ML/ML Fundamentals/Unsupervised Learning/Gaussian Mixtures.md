@@ -1,5 +1,5 @@
 # Gaussian Mixtures
-A Gaussian mixture model ( #GMM ) is a **probabilistic model** that assumes the instances were generated from a mixture of several Gaussian distributions whose parameters are unknown. All the instances generated from a single Gaussian distribution form a cluster that typically looks like an **ellipsoid** — each with its own shape, size, density, and orientation. GMMs can be used for density estimation, clustering, and anomaly detection.
+A Gaussian mixture model —or #GMM— is a **probabilistic model** that assumes the instances were generated from a mixture of several Gaussian distributions whose parameters are unknown. All the instances generated from a single Gaussian distribution form a cluster that typically looks like an **ellipsoid** — each with its own shape, size, density, and orientation. GMMs can be used for density estimation, clustering, and anomaly detection.
 
 The dataset $\mathbf{X}$ is assumed to have been generated through this **probabilistic process**:
 - For each instance, a cluster is picked randomly among the $k$ clusters. The probability of choosing the $j$-th cluster is the **cluster's weight** $\phi^{(j)}$. The index of the cluster chosen for the $i$-th instance is denoted $z^{(i)}$.
@@ -8,7 +8,7 @@ $$\mathbf{x}^{(i)} \sim \mathcal{N}\left(\boldsymbol{\mu}^{(j)}, \boldsymbol{\Si
 When you observe an instance you know it came from one of the Gaussians, but you don't know *which one*, nor the distributions' parameters.
 
 ## Expectation-Maximization Algorithm
-GMM relies on the expectation-maximization ( #EM ) algorithm:
+GMM relies on the expectation-maximization —or #EM— algorithm:
 
 1. **Choose k.** Decide in advance how many Gaussian components you want.
 2. **Initialize cluster parameters randomly.** Each cluster is characterized by three parameters:
@@ -99,7 +99,7 @@ X_new, y_new = gm.sample(6)
 y_new # array([0, 0, 1, 1, 1, 2]) -> ordered by cluster index
 ```
 
-It is also possible to **estimate the density** of the model at any given location. This is achieved using the `score_samples()` method: for each instance it is given, this method estimates the log of the probability density function ( #PDF ) at that location. The greater the score, the higher the density:
+It is also possible to **estimate the density** of the model at any given location. This is achieved using the `score_samples()` method: for each instance it is given, this method estimates the log of the probability density function —or #PDF— at that location. The greater the score, the higher the density:
 
 ```python
 gm.score_samples(X).round(2) 
