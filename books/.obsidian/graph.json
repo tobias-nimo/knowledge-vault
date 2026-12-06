@@ -1,5 +1,5 @@
 {
-  "collapse-filter": true,
+  "collapse-filter": false,
   "search": "",
   "showTags": false,
   "showAttachments": false,
@@ -8,59 +8,66 @@
   "collapse-color-groups": true,
   "colorGroups": [
     {
-      "query": "path:\"Hands-On ML/The Fundamentals of ML/The ML Landscape\"  ",
+      "query": "path:\"Hands-On ML/ML Fundamentals/The ML Landscape\"  ",
       "color": {
         "a": 1,
         "rgb": 14048348
       }
     },
     {
-      "query": "path:\"Hands-On ML/The Fundamentals of ML/End-to-End ML Project\"  ",
+      "query": "path:\"Hands-On ML/ML Fundamentals/End-to-End ML Project\"  ",
       "color": {
         "a": 1,
         "rgb": 14069084
       }
     },
     {
-      "query": "path:\"Hands-On ML/The Fundamentals of ML/Classification\"  ",
+      "query": "path:\"Hands-On ML/ML Fundamentals/Classification\"  ",
       "color": {
         "a": 1,
         "rgb": 11392604
       }
     },
     {
-      "query": "path: \"Hands-On ML/The Fundamentals of ML/Linear Models\"  ",
+      "query": "path: \"Hands-On ML/ML Fundamentals/Linear Models\"  ",
       "color": {
         "a": 1,
         "rgb": 6084188
       }
     },
     {
-      "query": "path:\"Hands-On ML/The Fundamentals of ML/Decision Trees\"  ",
+      "query": "path:\"Hands-On ML/ML Fundamentals/Decision Trees\"  ",
       "color": {
         "a": 1,
         "rgb": 6084269
       }
     },
     {
-      "query": "path:\"Hands-On ML/The Fundamentals of ML/Ensemble Learning\"  ",
+      "query": "path:\"Hands-On ML/ML Fundamentals/Ensemble Learning\"  ",
       "color": {
         "a": 1,
         "rgb": 6073814
       }
     },
     {
-      "query": "path:\"Hands-On ML/The Fundamentals of ML/Dimensionality Reduction\"  ",
+      "query": "path:\"Hands-On ML/ML Fundamentals/Dimensionality Reduction\"  ",
       "color": {
         "a": 1,
         "rgb": 6053078
       }
     },
     {
-      "query": "path:\"Hands-On ML/The Fundamentals of ML/Unsupervised Learning\"  ",
+      "query": "path:\"Hands-On ML/ML Fundamentals/Unsupervised Learning\"  ",
       "color": {
         "a": 1,
         "rgb": 11361494
+      }
+    },
+    {
+      "query": "path:\"Hands-On ML/Nueral Networks\" path:\"Hands-On ML/Nueral Networks/ANN\"  ",
+      "color": {
+        "a": 1,
+        "rgb": 14048429
       }
     }
   ],
