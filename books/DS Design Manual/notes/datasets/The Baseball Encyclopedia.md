@@ -20,7 +20,7 @@ The full historical record is at [baseball-reference.com](http://www.baseball-re
 - What is the trajectory of performance as players mature and age?
 - Does batting performance correlate with position played (are outfielders better hitters than infielders)?
 
-Almost 20,000 players over 150 years form a large, well-documented cohort that can serve as a **proxy for larger, less-documented populations**.
+The cohort of almost 20,000 players over 150 years is large and well-documented, so it can be used as a **proxy for larger, less-documented populations**.
 
 **Demographic and social questions:**
 - Do left-handed people have shorter lifespans than right-handers? Handedness is missing from most demographic data sets, and analysis of this one has been used to show that righties live longer.
